@@ -148,17 +148,17 @@ public class Calculator {
 
     // Quick manual test
     public static void main(String[] args) {
-        Calculator c = new Calculator();
-        System.out.println(c.calculate("2 + 3"));           // 5
-        System.out.println(c.calculate("-3 - -2 + 1"));       // 7
-        System.out.println(c.calculate("3 * -2 + 6"));      // 0
-        System.out.println(c.calculate("-5 + 10 / 2 * 3")); // 10
-        System.out.println(c.calculate("8 / 3"));           // 2
+        Calculator calculator = new Calculator();
+        System.out.println(calculator.calculate("2 + 3"));           // 5
+        System.out.println(calculator.calculate("-3 - -2 + 1"));       // 0
+        System.out.println(calculator.calculate("3 * -2 + 6"));      // 0
+        System.out.println(calculator.calculate("-5 + 10 / 2 * 3")); // 10
+        System.out.println(calculator.calculate("8 / 3"));           // 2
 
         // No-space inputs:
-        System.out.println(c.calculate("2+3"));             // 5
-        System.out.println(c.calculate("3*2+1"));           // 7
-        System.out.println(c.calculate("3*-2+6"));          // 0
-        System.out.println(c.calculate("-5+10/2*3"));       // 10
+        System.out.println(calculator.calculate("2+3"));             // 5
+        System.out.println(calculator.calculate("3*2+1"));           // 7
+        System.out.println(calculator.calculate("3*-2+6"));          // 0
+        System.out.println(calculator.calculate("-5+10/2*3"));       // 10
     }
 }
